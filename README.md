@@ -10,6 +10,6 @@ A personal cybersecurity lab for hands-on practice in a safe, isolated environme
 
 ## Labs
 - Command Injection (DVWA) - see labs/command-injection-dvwa
-
+- SQL Injection (DVWA) - see labs/sqli-dvwa
 ## Ethics
 All testing is done against systems I own or am authorized to test.
